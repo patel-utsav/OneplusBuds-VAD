@@ -1,0 +1,1 @@
+<plist version="1.0"><dict><key>CFBundleIdentifier</key><string>local.oneplusvad.probe</string><key>NSBluetoothAlwaysUsageDescription</key><string>Check whether connected Nord Buds expose a known Bluetooth service.</string></dict></plist>
